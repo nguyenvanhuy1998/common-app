@@ -1,8 +1,8 @@
 import {
-    ActivityIcon,
-    DocumentIcon,
-    HomeIcon,
-    ProfileIcon,
+  ActivityIcon,
+  DocumentIcon,
+  HomeIcon,
+  ProfileIcon,
 } from "@/assets/icons";
 import { FC } from "react";
 import { SvgProps } from "react-native-svg";
