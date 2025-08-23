@@ -1,10 +1,11 @@
+import { ThemedText } from "@/components/common";
 import React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 
 const HomeScreen = () => {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>HomeScreen</Text>
+      <ThemedText variant="h3">HomeScreen</ThemedText>
     </View>
   );
 };
@@ -16,9 +17,5 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
-  },
-  title: {
-    fontSize: 24,
-    fontWeight: "bold",
   },
 });

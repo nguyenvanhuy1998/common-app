@@ -1,10 +1,11 @@
+import { ThemedText } from "@/components/common";
 import React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, View } from "react-native";
 
 const ActivityScreen = () => {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>ActivityScreen</Text>
+      <ThemedText variant="h3">ActivityScreen</ThemedText>
     </View>
   );
 };

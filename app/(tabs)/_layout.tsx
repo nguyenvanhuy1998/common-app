@@ -1,8 +1,8 @@
+import { ThemedText } from "@/components/common";
 import { TabBarIcon, TABS_CONFIG } from "@/components/tabs";
 import { COLORS, SIZES } from "@/constants";
 import { Tabs } from "expo-router";
 import React from "react";
-import { Text } from "react-native";
 
 const TabLayout = () => {
   return (
@@ -26,16 +26,13 @@ const TabLayout = () => {
               <TabBarIcon SvgComponent={tab.Icon} color={color} />
             ),
             tabBarLabel: ({ color, focused }) => (
-              <Text
-                style={{
-                  color: color,
-                  fontWeight: focused ? "500" : "400",
-                  fontSize: SIZES.font_small,
-                  marginTop: SIZES.spacing_sm,
-                }}
+              <ThemedText
+                variant="tabLabel"
+                fontWeight={focused ? "500" : "400"}
+                color={color}
               >
                 {tab.title}
-              </Text>
+              </ThemedText>
             ),
           }}
         />
